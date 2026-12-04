@@ -32,7 +32,7 @@ The installer downloads the archive from the same release, checks it against
 - the license and notices in `~/.local/share/doc/webm-anything/`
 
 Run the same commands again to update. For a specific version, replace
-`latest/download` with `download/v1.2.0` (or any tag on the
+`latest/download` with `download/v1.2.1` (or any tag on the
 [releases page](https://github.com/divine-divide/webm-anything-releases/releases));
 each release's installer is pinned to its own version.
 
